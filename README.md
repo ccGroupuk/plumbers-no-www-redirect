@@ -30,3 +30,7 @@ forwarding. When that is done, this repository can be retired (records first).
 
 `index.html` and `404.html` are the same file on purpose: GitHub Pages serves
 `404.html` for any path that is not the home page.
+
+The other `.html` files are written by `node build-pages.mjs`, one per page of the
+real site, so inner pages forward properly instead of answering "404 not found".
+Run it again when pages are added; anything missing still forwards through `404.html`.
